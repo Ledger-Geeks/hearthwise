@@ -1,6 +1,4 @@
 # ── Secrets & environment variables ────────────────────────────
-.env
-.env.*
 !.env.example
 src/.env
 src/.env.*
@@ -69,7 +67,6 @@ uploads/
 data/
 
 # ── IDE & editors ───────────────────────────────────────────────
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -116,3 +113,4 @@ replit.nix
 *.orig
 .mypy_cache/
 .dmypy.json
+config.bat

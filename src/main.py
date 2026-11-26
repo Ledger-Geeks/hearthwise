@@ -57,6 +57,8 @@ async def startup_span():
     try:
         from models.db_schemas.nutrition_rag.schemas.nutrition_rag_base import SQLAlchemyBase
         from models.db_schemas.nutrition_rag.schemas import Project, Asset, DataChunk, User
+import utils.transport
+import utils.session
         async with app.db_engine.begin() as conn:
             await conn.run_sync(SQLAlchemyBase.metadata.create_all)
     except Exception as e:
